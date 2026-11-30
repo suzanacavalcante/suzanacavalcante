@@ -83,6 +83,8 @@ Rede social de filmes e séries com **grafo social** de verdade: seguir com apro
 
 | Projeto | Área | Descrição |
 | :--- | :--- | :--- |
+| **Tutor AWS** ![Em breve](https://img.shields.io/badge/EM%20BREVE-F59E0B?style=flat-square) | ![AI Engineering](https://img.shields.io/badge/AI%20Engineering-4338CA?style=flat-square) | Tutor com IA para a certificação AWS Cloud Practitioner, com agente em LangGraph e ferramentas via MCP |
+| **AssisteAí** ![Em breve](https://img.shields.io/badge/EM%20BREVE-F59E0B?style=flat-square) | ![Full Stack](https://img.shields.io/badge/Full%20Stack-0E7490?style=flat-square) | Rede social de filmes e séries com grafo social em Neo4j e API em Spring Boot |
 | [**Pokémon Battle**](https://github.com/suzanacavalcante/pokemon-battle) | ![ML](https://img.shields.io/badge/Machine%20Learning-7C3AED?style=flat-square) | Modelo para prever o vencedor de uma batalha Pokémon |
 | [**100 Days of Data Engineering**](https://github.com/suzanacavalcante/100-days-of-data-engineering) | ![Dados](https://img.shields.io/badge/Dados-0E7490?style=flat-square) | Um exercício ou mini projeto de Engenharia de Dados por dia, em Python |
 | [**Desafio Nubank**](https://github.com/suzanacavalcante/desafio-nubank-java) | ![Back-end](https://img.shields.io/badge/Back--end-334155?style=flat-square) | API REST em Java com Flyway, Testcontainers, ProblemDetail, CI e Docker Compose |
