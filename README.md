@@ -48,6 +48,32 @@ Clean/Hexagonal, DDD, TDD, ADRs e segurança desde o design
 
 <br/>
 
+## Certificações
+
+<div align="center">
+
+<img src="https://suzanacavalcante.com.br/svg/azure-fundamentals.png" height="110" alt="Microsoft Azure Fundamentals (AZ-900)" title="Microsoft Azure Fundamentals (AZ-900)" />
+&nbsp;&nbsp;
+<img src="https://suzanacavalcante.com.br/svg/azure-data-fundamentals.png" height="110" alt="Microsoft Azure Data Fundamentals (DP-900)" title="Microsoft Azure Data Fundamentals (DP-900)" />
+&nbsp;&nbsp;
+<img src="https://suzanacavalcante.com.br/svg/azure-ia-fundamentals.png" height="110" alt="Microsoft Azure AI Fundamentals (AI-900)" title="Microsoft Azure AI Fundamentals (AI-900)" />
+&nbsp;&nbsp;
+<img src="https://suzanacavalcante.com.br/svg/databrick-fundamentals.png" height="110" alt="Databricks Fundamentals" title="Databricks Fundamentals" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/AZ--900-Azure%20Fundamentals-0078D4?style=flat-square&labelColor=0F172A" alt="AZ-900" />
+<img src="https://img.shields.io/badge/DP--900-Azure%20Data%20Fundamentals-0078D4?style=flat-square&labelColor=0F172A" alt="DP-900" />
+<img src="https://img.shields.io/badge/AI--900-Azure%20AI%20Fundamentals-0078D4?style=flat-square&labelColor=0F172A" alt="AI-900" />
+<img src="https://img.shields.io/badge/Databricks-Fundamentals-FF3621?style=flat-square&labelColor=0F172A" alt="Databricks Fundamentals" />
+<img src="https://img.shields.io/badge/cPanel-CPP%20T299-FF6C2C?style=flat-square&labelColor=0F172A" alt="cPanel CPP T299" />
+
+<sub>Em preparação: <b>AWS Certified Cloud Practitioner (CLF-C02)</b> · <b>Databricks Certified Data Engineer Associate</b></sub>
+
+</div>
+
+<br/>
+
 ## Projetos em destaque
 
 <table>
@@ -88,32 +114,6 @@ Rede social de filmes e séries com **grafo social** de verdade: seguir com apro
 | [**Pokémon Battle**](https://github.com/suzanacavalcante/pokemon-battle) | ![ML](https://img.shields.io/badge/Machine%20Learning-7C3AED?style=flat-square) | Modelo para prever o vencedor de uma batalha Pokémon |
 | [**Desafio Nubank**](https://github.com/suzanacavalcante/desafio-nubank-java) | ![Back-end](https://img.shields.io/badge/Back--end-334155?style=flat-square) | API REST em Java com Flyway, Testcontainers, ProblemDetail, CI e Docker Compose |
 | [**Drawchitecture**](https://github.com/suzanacavalcante/drawchitecture) | ![Back-end](https://img.shields.io/badge/Back--end-334155?style=flat-square) | Ferramenta em Java para facilitar documentação de arquitetura |
-
-<br/>
-
-## Certificações
-
-<div align="center">
-
-<img src="https://suzanacavalcante.com.br/svg/azure-fundamentals.png" height="110" alt="Microsoft Azure Fundamentals (AZ-900)" title="Microsoft Azure Fundamentals (AZ-900)" />
-&nbsp;&nbsp;
-<img src="https://suzanacavalcante.com.br/svg/azure-data-fundamentals.png" height="110" alt="Microsoft Azure Data Fundamentals (DP-900)" title="Microsoft Azure Data Fundamentals (DP-900)" />
-&nbsp;&nbsp;
-<img src="https://suzanacavalcante.com.br/svg/azure-ia-fundamentals.png" height="110" alt="Microsoft Azure AI Fundamentals (AI-900)" title="Microsoft Azure AI Fundamentals (AI-900)" />
-&nbsp;&nbsp;
-<img src="https://suzanacavalcante.com.br/svg/databrick-fundamentals.png" height="110" alt="Databricks Fundamentals" title="Databricks Fundamentals" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/AZ--900-Azure%20Fundamentals-0078D4?style=flat-square&labelColor=0F172A" alt="AZ-900" />
-<img src="https://img.shields.io/badge/DP--900-Azure%20Data%20Fundamentals-0078D4?style=flat-square&labelColor=0F172A" alt="DP-900" />
-<img src="https://img.shields.io/badge/AI--900-Azure%20AI%20Fundamentals-0078D4?style=flat-square&labelColor=0F172A" alt="AI-900" />
-<img src="https://img.shields.io/badge/Databricks-Fundamentals-FF3621?style=flat-square&labelColor=0F172A" alt="Databricks Fundamentals" />
-<img src="https://img.shields.io/badge/cPanel-CPP%20T299-FF6C2C?style=flat-square&labelColor=0F172A" alt="cPanel CPP T299" />
-
-<sub>Em preparação: <b>Databricks Certified Data Engineer Associate</b></sub>
-
-</div>
 
 <br/>
 
