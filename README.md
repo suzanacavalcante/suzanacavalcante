@@ -191,10 +191,6 @@ Rede social de filmes e séries com **grafo social** de verdade: seguir com apro
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=suzanacavalcante&custom_title=Contribui%C3%A7%C3%B5es%20nos%20%C3%BAltimos%2030%20dias&bg_color=0F172A&color=CBD5E1&title_color=A5B4FC&line=22D3EE&point=A5B4FC&area=true&area_color=312E81&hide_border=true" width="100%" alt="Gráfico de atividade" />
-
-<br/><br/>
-
 <img src="https://komarev.com/ghpvc/?username=suzanacavalcante&label=Visitas%20ao%20perfil&color=0E7490&style=flat-square" alt="Visitas ao perfil" />
 
 </div>
