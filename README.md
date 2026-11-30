@@ -187,8 +187,19 @@ Rede social de filmes e séries com **grafo social** de verdade: seguir com apro
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=suzanacavalcante&show_icons=true&hide_border=true&count_private=true&bg_color=0F172A&title_color=A5B4FC&icon_color=22D3EE&text_color=CBD5E1" alt="Estatísticas do GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suzanacavalcante&layout=compact&hide_border=true&bg_color=0F172A&title_color=A5B4FC&text_color=CBD5E1" alt="Linguagens mais usadas" />
+<img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="Contribuições em 3D" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=suzanacavalcante&locale=pt_BR&hide_border=true&background=0F172A&ring=22D3EE&fire=A5B4FC&currStreakLabel=A5B4FC&sideLabels=CBD5E1&sideNums=F8FAFC&currStreakNum=F8FAFC&dates=64748B&stroke=334155" alt="Sequência de contribuições" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=suzanacavalcante&custom_title=Contribui%C3%A7%C3%B5es%20nos%20%C3%BAltimos%2030%20dias&bg_color=0F172A&color=CBD5E1&title_color=A5B4FC&line=22D3EE&point=A5B4FC&area=true&area_color=312E81&hide_border=true" width="100%" alt="Gráfico de atividade" />
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=suzanacavalcante&label=Visitas%20ao%20perfil&color=0E7490&style=flat-square" alt="Visitas ao perfil" />
 
 </div>
 
