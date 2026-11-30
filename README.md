@@ -1,140 +1,178 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=180&section=header&text=Suzana%20Cavalcante&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer&descAlignY=58&descSize=20" width="100%" alt="Suzana Cavalcante, AI Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:312E81,100:0E7490&height=200&section=header&text=Suzana%20Cavalcante&fontSize=46&fontColor=F8FAFC&fontAlignY=42&desc=AI%20Engineer%20%E2%80%A2%20Back-end%20%E2%80%A2%20Data%20Engineering&descSize=18&descAlignY=66&descColor=CBD5E1" width="100%" alt="Suzana Cavalcante · AI Engineer" />
 
-<a href="https://github.com/suzanacavalcante">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=4F46E5&center=true&vCenter=true&width=600&lines=Construindo+agentes+de+IA+com+LLMs;LangGraph+%E2%80%A2+MCP+%E2%80%A2+RAG+%E2%80%A2+FastAPI;Arquitetura+limpa%2C+DDD+e+TDD;Dados%2C+cloud+e+back-end+s%C3%B3lido" alt="Construindo agentes de IA com LLMs" />
-</a>
+<br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suzanacavalcante/)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://suzanacavalcante.com.br)
-[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:suzanacavalcantepc@gmail.com)
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3500&pause=1200&color=64748B&center=true&vCenter=true&width=620&lines=Agentes+de+IA+com+LLMs+em+produ%C3%A7%C3%A3o;LangGraph+%C2%B7+MCP+%C2%B7+RAG+%C2%B7+FastAPI;Arquitetura+limpa%2C+DDD+e+TDD" alt="Agentes de IA com LLMs em produção" />
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/suzanacavalcante/"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+<a href="https://suzanacavalcante.com.br"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=22D3EE" alt="Portfólio" /></a>
+<a href="mailto:suzanacavalcantepc@gmail.com"><img src="https://img.shields.io/badge/E--mail-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="E-mail" /></a>
 
 </div>
 
-## 🤖 Sobre mim
+<br/>
 
-Sou **AI Engineer** em formação, com base em **back-end e engenharia de dados**. Gosto de levar LLMs para produção do jeito certo: com arquitetura limpa, testes, observabilidade e segurança, e não só um prompt bonito.
+## Sobre mim
 
-```python
-class SuzanaCavalcante:
-    foco        = "AI Engineering"
-    construindo = ["agentes com LangGraph", "servidores MCP", "RAG com pgvector"]
-    base        = ["Python", "Java", "Engenharia de Dados", "Cloud (AWS)"]
-    pratica     = ["Clean/Hexagonal", "DDD", "TDD", "ADRs", "segurança desde o design"]
-    trabalho    = "Bradesco"
-```
+Sou **AI Engineer** em formação, com base em **back-end e engenharia de dados**, e atualmente trabalho no **Bradesco**. Gosto de levar LLMs para produção do jeito certo: com arquitetura limpa, testes, observabilidade e segurança, e não só um prompt bonito.
 
----
+<table>
+<tr>
+<td width="33%" valign="top">
 
-## 🌟 Projetos em destaque
+**Foco**
+
+AI Engineering: agentes com LangGraph, servidores MCP e RAG com pgvector
+
+</td>
+<td width="33%" valign="top">
+
+**Base**
+
+Python, Java, Engenharia de Dados e Cloud (AWS)
+
+</td>
+<td width="34%" valign="top">
+
+**Prática**
+
+Clean/Hexagonal, DDD, TDD, ADRs e segurança desde o design
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## Projetos em destaque
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🎓 Tutor AWS
-![Em breve](https://img.shields.io/badge/EM%20BREVE-F59E0B?style=flat-square)
-![AI](https://img.shields.io/badge/AI%20Engineering-4F46E5?style=flat-square)
+<h3>Tutor AWS</h3>
+
+<img src="https://img.shields.io/badge/EM%20BREVE-F59E0B?style=flat-square" alt="Em breve" />
+<img src="https://img.shields.io/badge/AI%20Engineering-4338CA?style=flat-square" alt="AI Engineering" />
 
 Tutor com IA em chat para a certificação **AWS Cloud Practitioner**. O LLM nunca inventa perguntas nem gabaritos: uma API de estudo é a fonte da verdade e o agente conversa e chama ferramentas via **MCP**.
 
-`LangGraph` `MCP` `FastAPI` `PostgreSQL` `pgvector` `Redis` `Langfuse` `Next.js` `Docker` `Terraform`
+<sub>LangGraph · MCP · FastAPI · PostgreSQL · pgvector · Redis · Langfuse · Next.js · Docker · Terraform</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### 🎬 AssisteAí
-![Em breve](https://img.shields.io/badge/EM%20BREVE-F59E0B?style=flat-square)
-![Full stack](https://img.shields.io/badge/Full%20Stack-06B6D4?style=flat-square)
+<h3>AssisteAí</h3>
+
+<img src="https://img.shields.io/badge/EM%20BREVE-F59E0B?style=flat-square" alt="Em breve" />
+<img src="https://img.shields.io/badge/Full%20Stack-0E7490?style=flat-square" alt="Full Stack" />
 
 Rede social de filmes e séries com **grafo social** de verdade: seguir com aprovação, listas colaborativas, seguidores em comum e bots automáticos que controlam o beta fechado.
 
-`Java 21` `Spring Boot` `PostgreSQL` `Neo4j` `JWT` `React` `TypeScript` `Docker` `Oracle OCI`
+<sub>Java 21 · Spring Boot · PostgreSQL · Neo4j · JWT · React · TypeScript · Docker · Oracle OCI</sub>
 
 </td>
 </tr>
 </table>
 
-### 🧪 Machine Learning, dados e back-end
+### Machine Learning, dados e back-end
 
-| Projeto | Área | Sobre |
-| :--- | :---: | :--- |
-| [**Pokémon Battle**](https://github.com/suzanacavalcante/pokemon-battle) | 🧠 ML | Modelo para prever o vencedor de uma batalha Pokémon |
-| [**100 Days of Data Engineering**](https://github.com/suzanacavalcante/100-days-of-data-engineering) | 📊 Dados | Um exercício ou mini projeto de Engenharia de Dados por dia, em Python |
-| [**Desafio Nubank**](https://github.com/suzanacavalcante/desafio-nubank-java) | ⚙️ Back-end | API REST em Java com Flyway, Testcontainers, `ProblemDetail`, CI e Docker Compose |
-| [**Drawchitecture**](https://github.com/suzanacavalcante/drawchitecture) | ⚙️ Back-end | Ferramenta em Java para facilitar documentação de arquitetura |
+| Projeto | Área | Descrição |
+| :--- | :--- | :--- |
+| [**Pokémon Battle**](https://github.com/suzanacavalcante/pokemon-battle) | ![ML](https://img.shields.io/badge/Machine%20Learning-7C3AED?style=flat-square) | Modelo para prever o vencedor de uma batalha Pokémon |
+| [**100 Days of Data Engineering**](https://github.com/suzanacavalcante/100-days-of-data-engineering) | ![Dados](https://img.shields.io/badge/Dados-0E7490?style=flat-square) | Um exercício ou mini projeto de Engenharia de Dados por dia, em Python |
+| [**Desafio Nubank**](https://github.com/suzanacavalcante/desafio-nubank-java) | ![Back-end](https://img.shields.io/badge/Back--end-334155?style=flat-square) | API REST em Java com Flyway, Testcontainers, ProblemDetail, CI e Docker Compose |
+| [**Drawchitecture**](https://github.com/suzanacavalcante/drawchitecture) | ![Back-end](https://img.shields.io/badge/Back--end-334155?style=flat-square) | Ferramenta em Java para facilitar documentação de arquitetura |
 
----
+<br/>
 
-## 🧰 Stack
+## Stack
 
 <table>
 <tr>
-<td align="center" width="140"><b>🧠 IA & LLMs</b></td>
+<td width="160"><b>IA & LLMs</b></td>
 <td>
-
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![Amazon Bedrock](https://img.shields.io/badge/Amazon%20Bedrock-01A88D?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![pgvector](https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Langfuse](https://img.shields.io/badge/Langfuse-0A0A0A?style=for-the-badge&logoColor=white)
-
+<img src="https://img.shields.io/badge/LangGraph-0F172A?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
+<img src="https://img.shields.io/badge/MCP-0F172A?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
+<img src="https://img.shields.io/badge/Ollama-0F172A?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+<img src="https://img.shields.io/badge/Amazon%20Bedrock-0F172A?style=for-the-badge" alt="Amazon Bedrock" />
+<img src="https://img.shields.io/badge/pgvector-0F172A?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="pgvector" />
+<img src="https://img.shields.io/badge/Langfuse-0F172A?style=for-the-badge" alt="Langfuse" />
 </td>
 </tr>
 <tr>
-<td align="center"><b>⚙️ Back-end</b></td>
+<td><b>Back-end</b></td>
 <td>
-
-<img src="https://skillicons.dev/icons?i=python,fastapi,flask,django,java,spring,ts,nodejs&perline=8" alt="Back-end" />
-
+<img src="https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
+<img src="https://img.shields.io/badge/FastAPI-0F172A?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Flask-0F172A?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+<img src="https://img.shields.io/badge/Django-0F172A?style=for-the-badge&logo=django&logoColor=44B78B" alt="Django" />
+<img src="https://img.shields.io/badge/Java-0F172A?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />
+<img src="https://img.shields.io/badge/Spring%20Boot-0F172A?style=for-the-badge&logo=springboot&logoColor=6DB33F" alt="Spring Boot" />
+<img src="https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Node.js-0F172A?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
 </td>
 </tr>
 <tr>
-<td align="center"><b>📊 Dados</b></td>
+<td><b>Dados</b></td>
 <td>
-
-<img src="https://skillicons.dev/icons?i=postgres,redis,kafka&perline=8" alt="Dados" />
-![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
+<img src="https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Redis-0F172A?style=for-the-badge&logo=redis&logoColor=FF4438" alt="Redis" />
+<img src="https://img.shields.io/badge/Apache%20Kafka-0F172A?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
+<img src="https://img.shields.io/badge/Neo4j-0F172A?style=for-the-badge&logo=neo4j&logoColor=4581C3" alt="Neo4j" />
+<img src="https://img.shields.io/badge/Oracle-0F172A?style=for-the-badge&logo=oracle&logoColor=F80000" alt="Oracle" />
+<img src="https://img.shields.io/badge/Power%20BI-0F172A?style=for-the-badge&logo=powerbi&logoColor=F2C811" alt="Power BI" />
 </td>
 </tr>
 <tr>
-<td align="center"><b>☁️ Cloud & DevOps</b></td>
+<td><b>Cloud & DevOps</b></td>
 <td>
-
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,terraform,githubactions,git&perline=8" alt="Cloud e DevOps" />
-
+<img src="https://img.shields.io/badge/AWS-0F172A?style=for-the-badge" alt="AWS" />
+<img src="https://img.shields.io/badge/Azure-0F172A?style=for-the-badge&logo=microsoftazure&logoColor=0078D4" alt="Azure" />
+<img src="https://img.shields.io/badge/Google%20Cloud-0F172A?style=for-the-badge&logo=googlecloud&logoColor=4285F4" alt="Google Cloud" />
+<img src="https://img.shields.io/badge/Docker-0F172A?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
+<img src="https://img.shields.io/badge/Kubernetes-0F172A?style=for-the-badge&logo=kubernetes&logoColor=326CE5" alt="Kubernetes" />
+<img src="https://img.shields.io/badge/Terraform-0F172A?style=for-the-badge&logo=terraform&logoColor=844FBA" alt="Terraform" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-0F172A?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
 </td>
 </tr>
 <tr>
-<td align="center"><b>🎨 Front-end</b></td>
+<td><b>Front-end</b></td>
 <td>
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,html,css&perline=8" alt="Front-end" />
-
+<img src="https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-0F172A?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Vite-0F172A?style=for-the-badge&logo=vite&logoColor=646CFF" alt="Vite" />
+<img src="https://img.shields.io/badge/HTML5-0F172A?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-0F172A?style=for-the-badge&logo=css&logoColor=1572B6" alt="CSS3" />
 </td>
 </tr>
 </table>
 
----
+<br/>
 
-## 📈 Atividade no GitHub
+## Atividade no GitHub
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=suzanacavalcante&show_icons=true&hide_border=true&count_private=true&theme=transparent" alt="Estatísticas do GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suzanacavalcante&layout=compact&hide_border=true&theme=transparent" alt="Linguagens mais usadas" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=suzanacavalcante&show_icons=true&hide_border=true&count_private=true&bg_color=0F172A&title_color=A5B4FC&icon_color=22D3EE&text_color=CBD5E1" alt="Estatísticas do GitHub" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suzanacavalcante&layout=compact&hide_border=true&bg_color=0F172A&title_color=A5B4FC&text_color=CBD5E1" alt="Linguagens mais usadas" />
 
 </div>
 
+<br/>
+
 <div align="center">
 
-> *"O código é como humor. Quando você tem que explicar, é ruim."* – Cory House
+<i>"O código é como humor. Quando você tem que explicar, é ruim."</i> — Cory House
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:4F46E5&height=100&section=footer" width="100%" alt="" />
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:312E81,100:0E7490&height=6&section=footer" width="100%" alt="" />
 
 </div>
