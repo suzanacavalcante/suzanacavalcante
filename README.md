@@ -187,10 +187,6 @@ Rede social de filmes e séries com **grafo social** de verdade: seguir com apro
 
 <div align="center">
 
-<img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="Contribuições em 3D" />
-
-<br/><br/>
-
 <img src="https://streak-stats.demolab.com?user=suzanacavalcante&locale=pt_BR&hide_border=true&background=0F172A&ring=22D3EE&fire=A5B4FC&currStreakLabel=A5B4FC&sideLabels=CBD5E1&sideNums=F8FAFC&currStreakNum=F8FAFC&dates=64748B&stroke=334155" alt="Sequência de contribuições" />
 
 <br/><br/>
