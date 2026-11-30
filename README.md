@@ -2,6 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:312E81,100:0E7490&height=200&section=header&text=Suzana%20Cavalcante&fontSize=46&fontColor=F8FAFC&fontAlignY=42&desc=AI%20Engineer%20%E2%80%A2%20Back-end%20%E2%80%A2%20Data%20Engineering&descSize=18&descAlignY=66&descColor=CBD5E1" width="100%" alt="Suzana Cavalcante · AI Engineer" />
 
+<a href="https://github.com/suzanacavalcante"><img src="https://img.shields.io/badge/Portugu%C3%AAs-4338CA?style=flat-square" alt="Português" /></a>
+<a href="https://github.com/suzanacavalcante/suzanacavalcante/blob/main/README.en.md"><img src="https://img.shields.io/badge/English-0F172A?style=flat-square" alt="English" /></a>
+
 <br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3500&pause=1200&color=64748B&center=true&vCenter=true&width=620&lines=Agentes+de+IA+com+LLMs+em+produ%C3%A7%C3%A3o;LangGraph+%C2%B7+MCP+%C2%B7+RAG+%C2%B7+FastAPI;Arquitetura+limpa%2C+DDD+e+TDD" alt="Agentes de IA com LLMs em produção" />
