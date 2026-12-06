@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center"> 
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:312E81,100:0E7490&height=200&section=header&text=Suzana%20Cavalcante&fontSize=46&fontColor=F8FAFC&fontAlignY=42&desc=AI%20Engineer%20%E2%80%A2%20Back-end%20%E2%80%A2%20Data%20Engineering&descSize=18&descAlignY=66&descColor=CBD5E1" width="100%" alt="Suzana Cavalcante · AI Engineer" />
 
