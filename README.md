@@ -62,6 +62,8 @@ Clean/Hexagonal, DDD, TDD, ADRs e segurança desde o design
 <img src="https://suzanacavalcante.com.br/svg/azure-ia-fundamentals.png" height="110" alt="Microsoft Azure AI Fundamentals (AI-900)" title="Microsoft Azure AI Fundamentals (AI-900)" />
 &nbsp;&nbsp;
 <img src="https://suzanacavalcante.com.br/svg/databrick-fundamentals.png" height="110" alt="Databricks Fundamentals" title="Databricks Fundamentals" />
+&nbsp;&nbsp;
+<img src="https://suzanacavalcante.com.br/svg/associate.png" height="110" alt="Databricks Certified Data Engineer Associate" title="Databricks Certified Data Engineer Associate" />
 
 <br/><br/>
 
@@ -69,9 +71,10 @@ Clean/Hexagonal, DDD, TDD, ADRs e segurança desde o design
 <img src="https://img.shields.io/badge/DP--900-Azure%20Data%20Fundamentals-0078D4?style=flat-square&labelColor=0F172A" alt="DP-900" />
 <img src="https://img.shields.io/badge/AI--900-Azure%20AI%20Fundamentals-0078D4?style=flat-square&labelColor=0F172A" alt="AI-900" />
 <img src="https://img.shields.io/badge/Databricks-Fundamentals-FF3621?style=flat-square&labelColor=0F172A" alt="Databricks Fundamentals" />
+<img src="https://img.shields.io/badge/Databricks-Data%20Engineer%20Associate-FF3621?style=flat-square&labelColor=0F172A" alt="Databricks Certified Data Engineer Associate" />
 <img src="https://img.shields.io/badge/cPanel-CPP%20T299-FF6C2C?style=flat-square&labelColor=0F172A" alt="cPanel CPP T299" />
 
-<sub>Em preparação: <b>AWS Certified Cloud Practitioner (CLF-C02)</b> · <b>Databricks Certified Data Engineer Associate</b></sub>
+<sub>Em preparação: <b>AWS Certified Cloud Practitioner (CLF-C02)</b></sub>
 
 </div>
 
